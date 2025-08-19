@@ -1,4 +1,4 @@
 # first-repo
 This is my first repo.
 <br>
-Author - Suprabhat Raj
+Author - Suprabhat Raj (install)
